@@ -1,6 +1,6 @@
 {
   "name": "com.github.zellydev-games.monostate",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "displayName": "Monostate",
   "description": "A simple, extensible, state machine framework and implementation for Unity",
   "unity": "6000.3",
