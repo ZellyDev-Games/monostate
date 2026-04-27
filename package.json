@@ -1,0 +1,19 @@
+{
+  "name": "com.github.zellydev-games.monostate",
+  "version": "0.1.0",
+  "displayName": "Monostate",
+  "description": "A simple, extensible, state machine framework and implementation for Unity",
+  "unity": "6000.3",
+  "author": {
+    "name": "ZellyDev Games",
+    "url": "https://zellydev.com"
+  },
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Basic Example",
+      "description": "A minimal example scene or setup.",
+      "path": "Samples~/Basic Example"
+    }
+  ]
+}
